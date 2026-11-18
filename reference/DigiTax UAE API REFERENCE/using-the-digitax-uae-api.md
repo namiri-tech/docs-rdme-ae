@@ -83,4 +83,4 @@ To recap:
 Welcome to the Less Taxing solution - DigiTax.
 
 
-<Image src="https://files.readme.io/d13b6d83ab31573e992719e15714a5956bbdc95acd27c17b572d9bfb0c750e8e-Full-Logo_Slogan_Colour.png" align="center" width="300px" />
+<Image src="https://files.readme.io/9ae3cd7b89fdf85ff685881df4c901a41aa0ae921a7e2bb5831a0d0e57598a0f-Full-Logo_Mint.png" align="center" width="300px" />
