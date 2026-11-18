@@ -1288,7 +1288,7 @@ paths:
                   issue_time: '15:08:00'
                   items:
                     - allowance_charges:
-                        - amount: 24.375
+                        - amount: 24.38
                           base_amount: 975
                           charge_indicator: true
                           multiplier_rate: 0.025
@@ -1755,7 +1755,7 @@ paths:
                   published "Standard invoice - Extensive" example.
                 summary: Extensive Invoice
                 value:
-                  accounting_cost: '4025:123:4343'
+                  accounting_cost: 4025:123:4343
                   additional_documents:
                     - document_description: Invoice is enclosed
                       id: DR-INV-001
@@ -4242,7 +4242,7 @@ paths:
                   issue_time: '15:08:00'
                   items:
                     - allowance_charges:
-                        - amount: 24.375
+                        - amount: 24.38
                           base_amount: 975
                           charge_indicator: true
                           multiplier_rate: 0.025
@@ -4862,7 +4862,7 @@ paths:
                   invoice - Extensive" example.
                 summary: Extensive Invoice
                 value:
-                  accounting_cost: '4025:123:4343'
+                  accounting_cost: 4025:123:4343
                   additional_documents:
                     - document_description: Invoice is enclosed
                       id: DR-INV-001
