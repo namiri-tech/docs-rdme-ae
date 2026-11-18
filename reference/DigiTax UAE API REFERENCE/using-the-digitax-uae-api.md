@@ -17,8 +17,7 @@ The premise is simple: DigiTax sits between your system and the tax authority's 
 You send invoice (and other document) data to DigiTax. DigiTax validates, enriches, signs, and routes them to the tax authority for fiscalization (meeting compliance and reporting requirements) giving you peace of mind and saving you time.
 
 
-<Image src="https://files.readme.io/962057ae5fb5cf6fd78c5c3a7a5065cc2b42d10a24798169d1ab2852a3b7fffa-DigiTax-TaxAuthoritiesRegulators.png" border={true} />
-
+<Image src="https://files.readme.io/962057ae5fb5cf6fd78c5c3a7a5065cc2b42d10a24798169d1ab2852a3b7fffa-DigiTax-TaxAuthoritiesRegulators.png" align="center" caption="DigiTax - Tax Regulators" border={true} />
 
 ***
 
@@ -85,6 +84,3 @@ Welcome to the Less Taxing solution - DigiTax.
 
 
 <Image src="https://files.readme.io/d13b6d83ab31573e992719e15714a5956bbdc95acd27c17b572d9bfb0c750e8e-Full-Logo_Slogan_Colour.png" align="center" width="300px" />
-
-
-<br />
