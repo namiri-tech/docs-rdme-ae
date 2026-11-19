@@ -3,7 +3,7 @@ info:
   title: DigiTax UAE API Endpoints
   description: DigiTax UAE Public API — Peppol PINT-AE compliant e-invoicing.
   version: '3'
-  termsOfService: https://digitax.tech/page/terms
+  termsOfService: https://digitax.tech/terms
   contact:
     name: DigiTax
     url: https://digitax.tech
@@ -1008,7 +1008,7 @@ paths:
                     The date on which the invoice was issued (YYYY-MM-DD). Must
                     not be in the future and must not be more than 30 days in
                     the past.
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 issue_time:
                   type: string
                   description: The invoice issue time (HH:MM:SS)
@@ -1017,7 +1017,7 @@ paths:
                   type: string
                   format: date
                   description: The payment due date (YYYY-MM-DD)
-                  example: '2026-08-13'
+                  example: '2026-12-18'
                 document_currency_code:
                   type: string
                   description: >-
@@ -1048,7 +1048,7 @@ paths:
                   description: >-
                     The VAT point date (YYYY-MM-DD). Must be strictly before the
                     issue_date.
-                  example: '2026-07-13'
+                  example: '2026-11-17'
                 buyer_reference:
                   type: string
                   description: >-
@@ -1151,9 +1151,9 @@ paths:
                 value:
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:38:00'
                   items:
                     - gross_price: 151
@@ -1190,12 +1190,12 @@ paths:
                     id: ZXC-CS-03
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-24'
+                  due_date: '2026-12-16'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 500
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1223,7 +1223,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: '236000'
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-19'
+                  tax_point_date: '2026-11-10'
                   trader_invoice_number: AE-001CS-TEST
                   transaction_types:
                     - CONTINUOUS_SUPPLY
@@ -1248,7 +1248,7 @@ paths:
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 150
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1282,9 +1282,9 @@ paths:
                       tax_rate: 0.05
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:08:00'
                   items:
                     - allowance_charges:
@@ -1332,9 +1332,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1352,7 +1352,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-AE-01
               document_level_allowance_e:
                 description: >-
@@ -1372,9 +1372,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1392,7 +1392,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-E-01
               document_level_allowance_o:
                 description: >-
@@ -1409,9 +1409,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1428,7 +1428,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-O-01
               document_level_allowance_z:
                 description: >-
@@ -1445,9 +1445,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1464,7 +1464,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-Z-01
               document_level_charge_ae:
                 description: >-
@@ -1484,9 +1484,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1504,7 +1504,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-AE-01
               document_level_charge_e:
                 description: >-
@@ -1524,9 +1524,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1544,7 +1544,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-E-01
               document_level_charge_o:
                 description: >-
@@ -1561,9 +1561,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1580,7 +1580,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-O-01
               document_level_charge_z:
                 description: >-
@@ -1597,9 +1597,9 @@ paths:
                       tax_rate: 0
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -1616,7 +1616,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-Z-01
               ecommerce:
                 description: >-
@@ -1646,7 +1646,7 @@ paths:
                       tax_rate: 0.05
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   delivery:
-                    actual_delivery_date: '2026-08-27'
+                    actual_delivery_date: '2026-11-18'
                     delivery_address:
                       additional_street_name: Additional Street Name
                       address_line: Address line 3
@@ -1660,9 +1660,9 @@ paths:
                     delivery_party_name: Delivery Party Name
                     delivery_terms_id: DAP
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '11:35:10'
                   items:
                     - allowance_charges:
@@ -1720,9 +1720,9 @@ paths:
                       street_name: King Fahd Road
                     delivery_terms_id: CIF
                   document_currency_code: USD
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:31:00'
                   items:
                     - gross_price: 50
@@ -1741,7 +1741,7 @@ paths:
                   payments:
                     - payment_means_code: '1'
                   tax_currency_exchange_rate: 3.67285
-                  tax_point_date: '2026-08-20'
+                  tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-001-Exports-TEST
                   transaction_types:
                     - EXPORTS
@@ -1788,13 +1788,13 @@ paths:
                   beneficiary_tax_number: '189098765401003'
                   billing_reference:
                     - id: INV-1001/2022
-                      issue_date: '2026-08-20'
+                      issue_date: '2026-11-11'
                   buyer_reference: BR-001/23
                   contract_document_reference:
                     id: BR-001/23
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   delivery:
-                    actual_delivery_date: '2026-08-20'
+                    actual_delivery_date: '2026-11-11'
                     delivery_address:
                       additional_street_name: Additional Street Name
                       address_line: Address line
@@ -1810,13 +1810,13 @@ paths:
                   despatch_document_reference:
                     id: DAR-001/23
                   document_currency_code: AED
-                  due_date: '2026-09-10'
+                  due_date: '2026-12-02'
                   invoice_period:
                     billing_frequency_code: OTH
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '18:24:10'
                   items:
                     - accounting_cost: ABC-001
@@ -1834,8 +1834,8 @@ paths:
                       buyers_item_id: art-to-001
                       gross_price: 1000
                       invoice_period:
-                        end_date: '2026-08-27'
-                        start_date: '2026-08-20'
+                        end_date: '2026-11-18'
+                        start_date: '2026-11-11'
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
                       note: Please check the invoice
                       order_line_reference:
@@ -1958,7 +1958,7 @@ paths:
                   project_reference: BR-001/23
                   receipt_document_reference:
                     id: RAR-001/23
-                  tax_point_date: '2026-08-19'
+                  tax_point_date: '2026-11-10'
                   tax_representative_party:
                     address:
                       additional_street_name: Additional Street Name
@@ -1996,9 +1996,9 @@ paths:
                   beneficiary_tax_number: '123456789098703'
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-24'
+                  due_date: '2026-12-16'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - allowance_charges:
                         - amount: 700
@@ -2034,9 +2034,9 @@ paths:
                 value:
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 1000
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -2066,9 +2066,9 @@ paths:
                 value:
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
                       price_amount: 1000
@@ -2114,9 +2114,9 @@ paths:
                     - id: Delivery Challans
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-10'
+                  due_date: '2026-12-02'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 100
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -2143,9 +2143,9 @@ paths:
                 value:
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-03'
+                  due_date: '2026-11-25'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 10
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -2191,18 +2191,18 @@ paths:
                       tax_rate: 0.05
                   billing_reference:
                     - id: INV-234-2025
-                      issue_date: '2026-08-27'
+                      issue_date: '2026-11-18'
                   buyer_reference: PO-AE-220
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   despatch_document_reference:
                     id: Memo-1000
                   document_currency_code: AED
-                  due_date: '2026-09-03'
+                  due_date: '2026-11-25'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-21'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-12'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '07:54:00'
                   items:
                     - allowance_charges:
@@ -2243,7 +2243,7 @@ paths:
                       card_primary_account_number: XXXXXXXXXXXX1234
                       payment_means_code: '55'
                   project_reference: Regular work
-                  tax_point_date: '2026-08-20'
+                  tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-01TEST
               summary_tax_invoice:
                 description: >-
@@ -2266,12 +2266,12 @@ paths:
                       tax_rate: 0.05
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-10'
+                  due_date: '2026-12-02'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - gross_price: 15
                       item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
@@ -2325,9 +2325,9 @@ paths:
                 value:
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:31:00'
                   items:
                     - gross_price: 50
@@ -2345,7 +2345,7 @@ paths:
                   payment_terms_note: within 15 days
                   payments:
                     - payment_means_code: '1'
-                  tax_point_date: '2026-08-20'
+                  tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-001-ZeroRated-TEST
       responses:
         '201':
@@ -2536,7 +2536,7 @@ paths:
                     The date on which the credit note was issued (YYYY-MM-DD).
                     Must not be in the future and must not be more than 30 days
                     in the past.
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 issue_time:
                   type: string
                   description: The credit note issue time (HH:MM:SS)
@@ -2545,7 +2545,7 @@ paths:
                   type: string
                   format: date
                   description: The payment due date (YYYY-MM-DD)
-                  example: '2026-08-13'
+                  example: '2026-12-18'
                 document_currency_code:
                   type: string
                   description: >-
@@ -2706,10 +2706,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -2759,9 +2759,9 @@ paths:
                   credit_note_reason_code: DL8.61.1.A
                   customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
                       price_amount: 500
@@ -2810,10 +2810,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -2884,10 +2884,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -3214,7 +3214,7 @@ paths:
                     The date on which the self-billed invoice was issued
                     (YYYY-MM-DD). Must not be in the future and must not be more
                     than 30 days in the past.
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 issue_time:
                   type: string
                   description: The invoice issue time (HH:MM:SS)
@@ -3223,7 +3223,7 @@ paths:
                   type: string
                   format: date
                   description: The payment due date (YYYY-MM-DD)
-                  example: '2026-08-13'
+                  example: '2026-12-18'
                 document_currency_code:
                   type: string
                   description: >-
@@ -3256,7 +3256,7 @@ paths:
                   description: >-
                     The VAT point date (YYYY-MM-DD). Must be strictly before the
                     issue_date.
-                  example: '2026-07-13'
+                  example: '2026-11-17'
                 buyer_reference:
                   type: string
                   description: >-
@@ -3382,17 +3382,17 @@ paths:
                       tax_rate: 0.05
                   billing_reference:
                     - id: INV-234-2025
-                      issue_date: '2026-08-27'
+                      issue_date: '2026-11-18'
                   buyer_reference: PO-AE-220
                   despatch_document_reference:
                     id: Memo-1000
                   document_currency_code: AED
-                  due_date: '2026-09-03'
+                  due_date: '2026-11-25'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-21'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-12'
                   invoice_type_code: '389'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '07:54:00'
                   items:
                     - allowance_charges:
@@ -3434,7 +3434,7 @@ paths:
                       payment_means_code: '55'
                   project_reference: Regular work
                   supplier_id: supplier_01HC3J1VVVM05YCTS61G7V3KC6
-                  tax_point_date: '2026-08-20'
+                  tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-01-SB-TEST
               standard_self_billed_invoice_minimal:
                 description: >-
@@ -3443,9 +3443,9 @@ paths:
                 summary: Standard Self-Billed Invoice — Mandatory Fields Only
                 value:
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '389'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
                       price_amount: 500
@@ -3653,7 +3653,7 @@ paths:
                     The date on which the self-billed credit note was issued
                     (YYYY-MM-DD). Must not be in the future and must not be more
                     than 30 days in the past.
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 issue_time:
                   type: string
                   description: The credit note issue time (HH:MM:SS)
@@ -3662,7 +3662,7 @@ paths:
                   type: string
                   format: date
                   description: The payment due date (YYYY-MM-DD)
-                  example: '2026-08-13'
+                  example: '2026-12-18'
                 document_currency_code:
                   type: string
                   description: >-
@@ -3821,10 +3821,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '261'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -3871,9 +3871,9 @@ paths:
                   credit_note_reason: Supply was cancelled
                   credit_note_reason_code: DL8.61.1.A
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '261'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
                       price_amount: 500
@@ -4036,9 +4036,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:38:00'
                   items:
                     - commodity_code: G
@@ -4096,12 +4096,12 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-24'
+                  due_date: '2026-12-16'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4143,7 +4143,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: '236000'
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-19'
+                  tax_point_date: '2026-11-10'
                   trader_invoice_number: AE-001CS-TEST-D
                   transaction_types:
                     - CONTINUOUS_SUPPLY
@@ -4181,7 +4181,7 @@ paths:
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4236,9 +4236,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:08:00'
                   items:
                     - allowance_charges:
@@ -4307,9 +4307,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4335,7 +4335,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-AE-01-D
               detailed_document_level_allowance_e:
                 description: >-
@@ -4368,9 +4368,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4396,7 +4396,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-E-01-D
               detailed_document_level_allowance_o:
                 description: >-
@@ -4426,9 +4426,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4453,7 +4453,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-O-01-D
               detailed_document_level_allowance_z:
                 description: >-
@@ -4483,9 +4483,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4510,7 +4510,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-ALLOW-Z-01-D
               detailed_document_level_charge_ae:
                 description: >-
@@ -4543,9 +4543,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4571,7 +4571,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-AE-01-D
               detailed_document_level_charge_e:
                 description: >-
@@ -4604,9 +4604,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4632,7 +4632,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-E-01-D
               detailed_document_level_charge_o:
                 description: >-
@@ -4662,9 +4662,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '480'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4689,7 +4689,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-O-01-D
               detailed_document_level_charge_z:
                 description: >-
@@ -4719,9 +4719,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -4746,7 +4746,7 @@ paths:
                       payee_account_name: current account
                       payee_financial_institution_bic: ABORAEADXXX
                       payment_means_code: '30'
-                  tax_point_date: '2026-08-22'
+                  tax_point_date: '2026-11-13'
                   trader_invoice_number: AE-CHARGE-Z-01-D
               detailed_ecommerce:
                 description: >-
@@ -4789,7 +4789,7 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   delivery:
-                    actual_delivery_date: '2026-08-27'
+                    actual_delivery_date: '2026-11-18'
                     delivery_address:
                       additional_street_name: Additional Street Name
                       address_line: Address line 3
@@ -4803,9 +4803,9 @@ paths:
                     delivery_party_name: Delivery Party Name
                     delivery_terms_id: DAP
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '11:35:10'
                   items:
                     - allowance_charges:
@@ -4895,7 +4895,7 @@ paths:
                   beneficiary_tax_number: '189098765401003'
                   billing_reference:
                     - id: INV-1001/2022
-                      issue_date: '2026-08-20'
+                      issue_date: '2026-11-11'
                   buyer_reference: BR-001/23
                   contract_document_reference:
                     id: BR-001/23
@@ -4914,7 +4914,7 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   delivery:
-                    actual_delivery_date: '2026-08-20'
+                    actual_delivery_date: '2026-11-11'
                     delivery_address:
                       additional_street_name: Additional Street Name
                       address_line: Address line
@@ -4930,13 +4930,13 @@ paths:
                   despatch_document_reference:
                     id: DAR-001/23
                   document_currency_code: AED
-                  due_date: '2026-09-10'
+                  due_date: '2026-12-02'
                   invoice_period:
                     billing_frequency_code: OTH
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '18:24:10'
                   items:
                     - accounting_cost: ABC-001
@@ -4959,8 +4959,8 @@ paths:
                       gross_price: 1000
                       hs_code: '841440000000'
                       invoice_period:
-                        end_date: '2026-08-27'
-                        start_date: '2026-08-20'
+                        end_date: '2026-11-18'
+                        start_date: '2026-11-11'
                       item_code: COMP-C900-IND
                       item_properties:
                         - name: colour
@@ -5132,7 +5132,7 @@ paths:
                   project_reference: BR-001/23
                   receipt_document_reference:
                     id: RAR-001/23
-                  tax_point_date: '2026-08-19'
+                  tax_point_date: '2026-11-10'
                   tax_representative_party:
                     address:
                       additional_street_name: Additional Street Name
@@ -5183,9 +5183,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-24'
+                  due_date: '2026-12-16'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - allowance_charges:
                         - amount: 700
@@ -5242,9 +5242,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: G
@@ -5296,9 +5296,9 @@ paths:
                       street_name: George Street
                     delivery_terms_id: CIF
                   document_currency_code: USD
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:31:00'
                   items:
                     - commodity_code: G
@@ -5355,9 +5355,9 @@ paths:
                       street_name: George Street
                     delivery_terms_id: CIF
                   document_currency_code: USD
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:31:00'
                   items:
                     - commodity_code: G
@@ -5407,9 +5407,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: G
@@ -5451,9 +5451,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-08-27'
+                  due_date: '2026-11-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -5504,9 +5504,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -5593,9 +5593,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-10'
+                  due_date: '2026-12-02'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -5643,9 +5643,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-03'
+                  due_date: '2026-11-25'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -5699,7 +5699,7 @@ paths:
                       tax_rate: 0.05
                   billing_reference:
                     - id: INV-234-2025
-                      issue_date: '2026-08-27'
+                      issue_date: '2026-11-18'
                   buyer_reference: PO-AE-220
                   customer_party:
                     address:
@@ -5718,12 +5718,12 @@ paths:
                   despatch_document_reference:
                     id: Memo-1000
                   document_currency_code: AED
-                  due_date: '2026-09-03'
+                  due_date: '2026-11-25'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-21'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-12'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '07:54:00'
                   items:
                     - allowance_charges:
@@ -5772,7 +5772,7 @@ paths:
                       card_primary_account_number: XXXXXXXXXXXX1234
                       payment_means_code: '55'
                   project_reference: Regular work
-                  tax_point_date: '2026-08-20'
+                  tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-01TEST-D
               detailed_summary_tax_invoice:
                 description: >-
@@ -5808,12 +5808,12 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-10'
+                  due_date: '2026-12-02'
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -5908,9 +5908,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-11'
+                  due_date: '2026-12-03'
                   invoice_type_code: '380'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '17:31:00'
                   items:
                     - commodity_code: G
@@ -5936,7 +5936,7 @@ paths:
                   payment_terms_note: within 15 days
                   payments:
                     - payment_means_code: '1'
-                  tax_point_date: '2026-08-20'
+                  tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-001-ZeroRated-TEST-D
       responses:
         '201':
@@ -6002,7 +6002,7 @@ paths:
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: G
@@ -6071,10 +6071,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -6145,9 +6145,9 @@ paths:
                     tax_identification_number: '1058273649'
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -6217,10 +6217,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -6290,7 +6290,7 @@ paths:
                     tax_registration_number: '105827364900003'
                   document_currency_code: AED
                   invoice_type_code: '381'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: G
@@ -6352,9 +6352,9 @@ paths:
                 summary: Detailed Self-Billed Invoice
                 value:
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '389'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: S
@@ -6397,9 +6397,9 @@ paths:
                 summary: Passport-Identified Supplier
                 value:
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '389'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: G
@@ -6440,9 +6440,9 @@ paths:
                 summary: Standard Self-Billed Invoice — Mandatory Fields Only
                 value:
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '389'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -6528,7 +6528,7 @@ paths:
                   credit_note_reason_code: DL8.61.1.E
                   document_currency_code: AED
                   invoice_type_code: '261'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: G
@@ -6571,7 +6571,7 @@ paths:
                   credit_note_reason_code: VD
                   document_currency_code: AED
                   invoice_type_code: '261'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '10:00:00'
                   items:
                     - commodity_code: S
@@ -6635,10 +6635,10 @@ paths:
                     id: Memo-1000
                   document_currency_code: AED
                   invoice_period:
-                    end_date: '2026-08-27'
-                    start_date: '2026-08-20'
+                    end_date: '2026-11-18'
+                    start_date: '2026-11-11'
                   invoice_type_code: '261'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   issue_time: '15:55:00'
                   items:
                     - allowance_charges:
@@ -6706,9 +6706,9 @@ paths:
                   credit_note_reason: Supply was cancelled
                   credit_note_reason_code: DL8.61.1.A
                   document_currency_code: AED
-                  due_date: '2026-09-26'
+                  due_date: '2026-12-18'
                   invoice_type_code: '261'
-                  issue_date: '2026-08-27'
+                  issue_date: '2026-11-18'
                   items:
                     - commodity_code: G
                       description: >-
@@ -7735,7 +7735,7 @@ components:
         issue_date:
           type: string
           description: The issue date of the preceding invoice (BT-26, YYYY-MM-DD)
-          example: '2026-07-14'
+          example: '2026-11-18'
     AdditionalDocumentReference:
       type: object
       description: A supporting document that accompanies the invoice (BG-24)
@@ -7764,11 +7764,11 @@ components:
         start_date:
           type: string
           description: The start date of the invoice period (YYYY-MM-DD)
-          example: '2026-07-14'
+          example: '2026-11-18'
         end_date:
           type: string
           description: The end date of the invoice period (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-12-18'
         billing_frequency_code:
           type: string
           description: >-
@@ -7786,7 +7786,7 @@ components:
         actual_delivery_date:
           type: string
           description: The actual delivery date (YYYY-MM-DD)
-          example: '2026-07-14'
+          example: '2026-11-18'
         delivery_location_id:
           type: string
           description: The identifier of the delivery location
@@ -7986,7 +7986,7 @@ components:
         payment_terms_due_date:
           type: string
           description: The due date for payment (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-11-18'
     TaxBreakdown:
       type: object
       description: A breakdown of VAT by category
@@ -8259,7 +8259,7 @@ components:
           type: string
           format: date
           description: The date the invoice was issued (YYYY-MM-DD)
-          example: '2026-07-14'
+          example: '2026-11-18'
         issue_time:
           type: string
           description: The time the invoice was issued (HH:MM:SS)
@@ -8268,14 +8268,14 @@ components:
           type: string
           format: date
           description: The payment due date (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-12-18'
         tax_point_date:
           type: string
           format: date
           description: >-
             The date for tax purposes (VAT point date) (YYYY-MM-DD). Must be
             strictly before the issue_date.
-          example: '2026-07-13'
+          example: '2026-11-17'
         document_currency_code:
           type: string
           description: The currency of the invoice amounts
@@ -8811,7 +8811,7 @@ components:
           type: string
           format: date
           description: The date the invoice was issued (YYYY-MM-DD)
-          example: '2026-07-14'
+          example: '2026-11-18'
         issue_time:
           type: string
           description: The time the invoice was issued (HH:MM:SS)
@@ -8820,14 +8820,14 @@ components:
           type: string
           format: date
           description: The payment due date (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-12-18'
         tax_point_date:
           type: string
           format: date
           description: >-
             The VAT point date (YYYY-MM-DD). Must be strictly before the
             issue_date.
-          example: '2026-07-13'
+          example: '2026-11-17'
         document_currency_code:
           type: string
           description: The currency of the invoice amounts
@@ -9524,7 +9524,7 @@ components:
         payment_terms_due_date:
           type: string
           description: The payment due date (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-11-18'
     CreateInvoiceItemRequest:
       type: object
       required:
@@ -9863,7 +9863,7 @@ components:
           description: >-
             The date on which the invoice was issued (YYYY-MM-DD). Must not be
             in the future and must not be more than 30 days in the past.
-          example: '2026-07-14'
+          example: '2026-11-18'
         issue_time:
           type: string
           description: The invoice issue time (HH:MM:SS)
@@ -9872,7 +9872,7 @@ components:
           type: string
           format: date
           description: The payment due date (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-12-18'
         document_currency_code:
           type: string
           description: >-
@@ -9898,7 +9898,7 @@ components:
           description: >-
             The VAT point date (YYYY-MM-DD). Must be strictly before the
             issue_date.
-          example: '2026-07-13'
+          example: '2026-11-17'
         buyer_reference:
           type: string
           description: >-
@@ -10052,7 +10052,7 @@ components:
           description: >-
             The date on which the credit note was issued (YYYY-MM-DD). Must not
             be in the future and must not be more than 30 days in the past.
-          example: '2026-07-14'
+          example: '2026-11-18'
         issue_time:
           type: string
           description: The credit note issue time (HH:MM:SS)
@@ -10061,7 +10061,7 @@ components:
           type: string
           format: date
           description: The payment due date (YYYY-MM-DD)
-          example: '2026-08-13'
+          example: '2026-12-18'
         document_currency_code:
           type: string
           description: >-
