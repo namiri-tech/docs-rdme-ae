@@ -1143,6 +1143,36 @@ paths:
                     Must differ from the business's own TRN.
                   example: '123456789098703'
             examples:
+              repeated_item:
+                description: >-
+                  The same catalogue item on two lines, for example at different
+                  prices. Repeated lines are accepted; the caller is responsible
+                  for not sending a line twice by mistake.
+                summary: Repeated Item
+                value:
+                  customer_party_id: party_01HFXK2VV2M05YCTS61G7V3KC6
+                  document_currency_code: AED
+                  due_date: '2026-08-27'
+                  invoice_type_code: '480'
+                  issue_date: '2026-08-27'
+                  issue_time: '17:38:00'
+                  items:
+                    - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
+                      price_amount: 150
+                      quantity: 10
+                      tax_category_code: O
+                      tax_rate: 0
+                      unit_of_measure_code: H87
+                    - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
+                      price_amount: 120
+                      quantity: 5
+                      tax_category_code: O
+                      tax_rate: 0
+                      unit_of_measure_code: H87
+                  payment_terms_note: Cash payment
+                  payments:
+                    - payment_means_code: '10'
+                  trader_invoice_number: AE-RI-001Test
               commercial_invoice:
                 description: >-
                   Invoice for a supply outside the scope of UAE VAT (type 480);
@@ -3436,6 +3466,36 @@ paths:
                   supplier_id: supplier_01HC3J1VVVM05YCTS61G7V3KC6
                   tax_point_date: '2026-11-11'
                   trader_invoice_number: AE-01-SB-TEST
+              self_billed_repeated_item:
+                description: >-
+                  The same catalogue item on two lines, for example at different
+                  prices. Repeated lines are accepted; the caller is responsible
+                  for not sending a line twice by mistake.
+                summary: Self-Billed Invoice — Repeated Item
+                value:
+                  document_currency_code: AED
+                  due_date: '2026-09-26'
+                  invoice_type_code: '389'
+                  issue_date: '2026-08-27'
+                  items:
+                    - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
+                      price_amount: 500
+                      quantity: 1
+                      tax_category_code: S
+                      tax_rate: 0.05
+                      unit_of_measure_code: EA
+                    - item_id: item_01HFXK2VV2M05YCTS61G7SVCS1
+                      price_amount: 450
+                      quantity: 2
+                      tax_category_code: S
+                      tax_rate: 0.05
+                      unit_of_measure_code: EA
+                  payments:
+                    - payee_account_id: AE070331234567890123456
+                      payee_account_name: ACME Trading LLC
+                      payment_means_code: '30'
+                  supplier_id: supplier_01HC3J1VVVM05YCTS61G7V3KC6
+                  trader_invoice_number: ACME-SBI-2026-0003
               standard_self_billed_invoice_minimal:
                 description: >-
                   Minimal valid self-billed invoice containing only the required
@@ -8159,6 +8219,11 @@ components:
             The nature code of the item, required when the tax category is
             reverse charge (AE)
           example: DL8.48.8.2
+        original_invoice_item_id:
+          type: string
+          description: >-
+            On a credit note line, the `id` of the original invoice line it
+            credits
     Invoice:
       type: object
       description: >-
@@ -9623,6 +9688,13 @@ components:
             The item nature code, required when tax category is reverse charge
             (AE). See `GET /resources/goods-types` for available values.
           example: DL8.48.8.2
+        original_invoice_item_id:
+          type: string
+          description: >-
+            Credit notes only: the `id` of the original invoice's line being
+            credited (the `id` of an item in the original invoice's `items`).
+            Required when the original invoice has this item on more than one
+            line. Each original line can be credited once per credit note.
     DetailedSupplier:
       description: >-
         The supplier being self-billed. Matched on `tax_identification_number`
@@ -9803,6 +9875,13 @@ components:
             The item nature code, required when tax category is reverse charge
             (AE). See `GET /resources/goods-types` for available values.
           example: DL8.48.8.2
+        original_invoice_item_id:
+          type: string
+          description: >-
+            Credit notes only: the `id` of the original invoice's line being
+            credited (the `id` of an item in the original invoice's `items`).
+            Required when the original invoice has this item on more than one
+            line. Each original line can be credited once per credit note.
     DetailedInvoiceDocument:
       type: object
       description: >-
