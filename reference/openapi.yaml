@@ -716,9 +716,10 @@ paths:
                   description: >-
                     The Service Accounting Code for the item. Required when
                     commodity_code is S (services) or B (both goods and
-                    services). See `GET /resources/service-codes` for suggested
-                    values (UN CPC Version 2.1 service codes); the value is not
-                    validated against that list yet.
+                    services) up to PINT AE 1.0.4, and optional from 1.0.5. See
+                    `GET /resources/service-codes` for suggested values (UN CPC
+                    Version 2.1 service codes); the value is not validated
+                    against that list yet.
                   example: '83111'
                 tax_category_code:
                   type: string
@@ -862,8 +863,9 @@ paths:
                   type: string
                   description: >-
                     The Service Accounting Code for the item. Required when
-                    commodity_code is S or B, and not allowed when it is G. See
-                    `GET /resources/service-codes`.
+                    commodity_code is S or B up to PINT AE 1.0.4 and optional
+                    from 1.0.5. Not allowed when it is G. See `GET
+                    /resources/service-codes`.
                   example: '83111'
                 item_code:
                   type: string
@@ -9764,10 +9766,10 @@ components:
           type: string
           description: >-
             The Service Accounting Code for the item. Required when
-            commodity_code is S (services) or B (both goods and services). See
-            `GET /resources/service-codes` for suggested values (UN CPC Version
-            2.1 service codes); the value is not validated against that list
-            yet.
+            commodity_code is S (services) or B (both goods and services) up to
+            PINT AE 1.0.4, and optional from 1.0.5. See `GET
+            /resources/service-codes` for suggested values (UN CPC Version 2.1
+            service codes); the value is not validated against that list yet.
           example: '83111'
         standard_item_id:
           type: string
