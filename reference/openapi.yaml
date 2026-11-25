@@ -7035,12 +7035,16 @@ components:
 
         and a VAT registration number here — no electronic address and no legal
 
-        registration identifier. The tax registration number is mandatory, so a
+        registration identifier. The tax registration number is mandatory up to
+        PINT AE
 
-        representative identified only by a TIN cannot be expressed.
+        1.0.4 and optional from 1.0.5, so a representative identified only by a
+        TIN
+
+        cannot be expressed. Whether it is required follows the PINT AE version
+        in force.
       required:
         - party_name
-        - tax_registration_number
         - address
       properties:
         party_name:
@@ -7049,7 +7053,9 @@ components:
           example: AE Tax Agents LLC
         tax_registration_number:
           type: string
-          description: The tax representative's UAE Tax Registration Number (TRN)
+          description: >-
+            The tax representative's UAE Tax Registration Number (TRN). Required
+            up to PINT AE 1.0.4, optional from 1.0.5.
           example: '105827364900003'
         address:
           $ref: '#/components/schemas/Address'
