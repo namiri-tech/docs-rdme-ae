@@ -4,3 +4,4 @@
 - post_detailed-self-billed-invoices
 - get_self-billed-invoices-invoice-id-documents
 - get_self-billed-invoices-invoice-id-documents-document-id
+- get_self-billed-invoices-invoice-id-attachments-index

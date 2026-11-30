@@ -4,3 +4,4 @@
 - post_detailed-credit-notes
 - get_credit-notes-credit-note-id-documents
 - get_credit-notes-credit-note-id-documents-document-id
+- get_credit-notes-credit-note-id-attachments-index

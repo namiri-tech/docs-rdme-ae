@@ -4,3 +4,4 @@
 - post_detailed-invoices
 - get_invoices-invoice-id-documents
 - get_invoices-invoice-id-documents-document-id
+- get_invoices-invoice-id-attachments-index
