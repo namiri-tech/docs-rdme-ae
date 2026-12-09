@@ -1132,6 +1132,7 @@ paths:
                   example: 0
                 beneficiary_tax_number:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -1139,6 +1140,7 @@ paths:
                   example: '123456789098703'
                 principle_trn:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN of the principal for Disclosed Agent billing.
                     Required when `transaction_types` includes `AGENT_BILLING`.
@@ -2721,6 +2723,7 @@ paths:
                     - CONTINUOUS_SUPPLY
                 beneficiary_tax_number:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -2728,6 +2731,7 @@ paths:
                   example: '123456789098703'
                 principle_trn:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN of the principal for Disclosed Agent billing.
                     Required when `transaction_types` includes `AGENT_BILLING`.
@@ -3163,6 +3167,7 @@ paths:
                   properties:
                     tax_registration_number:
                       type: string
+                      maxLength: 15
                       description: >-
                         The UAE Tax Registration Number (TRN). Self-billing
                         requires the supplier to be VAT-registered, so this is
@@ -3437,6 +3442,7 @@ paths:
                   example: 0
                 beneficiary_tax_number:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -3444,6 +3450,7 @@ paths:
                   example: '123456789098703'
                 principle_trn:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN of the principal for Disclosed Agent billing.
                     Required when `transaction_types` includes `AGENT_BILLING`.
@@ -3931,6 +3938,7 @@ paths:
                     - CONTINUOUS_SUPPLY
                 beneficiary_tax_number:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -3938,6 +3946,7 @@ paths:
                   example: '123456789098703'
                 principle_trn:
                   type: string
+                  maxLength: 15
                   description: >-
                     The TRN of the principal for Disclosed Agent billing.
                     Required when `transaction_types` includes `AGENT_BILLING`.
@@ -7362,6 +7371,7 @@ components:
           example: AE Tax Agents LLC
         tax_registration_number:
           type: string
+          maxLength: 15
           description: >-
             The tax representative's UAE Tax Registration Number (TRN). Required
             up to PINT AE 1.0.4, optional from 1.0.5.
@@ -7589,12 +7599,14 @@ components:
       properties:
         tax_identification_number:
           type: string
+          maxLength: 10
           description: >-
             The UAE Tax Identification Number (TIN) — the universal 10-digit FTA
             identity
           example: '1058273649'
         tax_registration_number:
           type: string
+          maxLength: 15
           description: >-
             The UAE Tax Registration Number (TRN). Only VAT-registered taxpayers
             have one
@@ -7677,6 +7689,7 @@ components:
           example: '1058273649'
         tax_registration_number:
           type: string
+          maxLength: 15
           description: >-
             The UAE Tax Registration Number (TRN), which marks UAE VAT
             registration. Only a UAE-registered party may have one (see
@@ -10120,6 +10133,7 @@ components:
           properties:
             tax_registration_number:
               type: string
+              maxLength: 15
               description: >-
                 The UAE Tax Registration Number (TRN). Self-billing requires the
                 supplier to be VAT-registered, so this is always required.
@@ -10469,12 +10483,14 @@ components:
           example: 0
         beneficiary_tax_number:
           type: string
+          maxLength: 15
           description: >-
             The TRN or TIN of the beneficiary for Free Trade Zone supplies.
             Required when `transaction_types` includes `FREE_TRADE_ZONE`.
           example: '123456789098703'
         principle_trn:
           type: string
+          maxLength: 15
           description: >-
             The TRN of the principal for Disclosed Agent billing. Required when
             `transaction_types` includes `AGENT_BILLING`. Must differ from the
@@ -10659,12 +10675,14 @@ components:
             - CONTINUOUS_SUPPLY
         beneficiary_tax_number:
           type: string
+          maxLength: 15
           description: >-
             The TRN or TIN of the beneficiary for Free Trade Zone supplies.
             Required when `transaction_types` includes `FREE_TRADE_ZONE`.
           example: '123456789098703'
         principle_trn:
           type: string
+          maxLength: 15
           description: >-
             The TRN of the principal for Disclosed Agent billing. Required when
             `transaction_types` includes `AGENT_BILLING`. Must differ from the
