@@ -1133,9 +1133,11 @@ paths:
                 beneficiary_tax_number:
                   type: string
                   description: >-
-                    The TRN or TIN of the beneficiary for Free Trade Zone
-                    supplies. Required when `transaction_types` includes
-                    `FREE_TRADE_ZONE`.
+                    Identifier of the beneficiary. Required when
+                    `transaction_types` includes `FREE_TRADE_ZONE`. Use the UAE
+                    TRN or TIN where the beneficiary has one; otherwise the
+                    identifier issued by the beneficiary's jurisdiction, such as
+                    a legal or business registration number.
                   example: '123456789098703'
                 principle_trn:
                   type: string
@@ -2722,9 +2724,11 @@ paths:
                 beneficiary_tax_number:
                   type: string
                   description: >-
-                    The TRN or TIN of the beneficiary for Free Trade Zone
-                    supplies. Required when `transaction_types` includes
-                    `FREE_TRADE_ZONE`.
+                    Identifier of the beneficiary. Required when
+                    `transaction_types` includes `FREE_TRADE_ZONE`. Use the UAE
+                    TRN or TIN where the beneficiary has one; otherwise the
+                    identifier issued by the beneficiary's jurisdiction, such as
+                    a legal or business registration number.
                   example: '123456789098703'
                 principle_trn:
                   type: string
@@ -3438,9 +3442,11 @@ paths:
                 beneficiary_tax_number:
                   type: string
                   description: >-
-                    The TRN or TIN of the beneficiary for Free Trade Zone
-                    supplies. Required when `transaction_types` includes
-                    `FREE_TRADE_ZONE`.
+                    Identifier of the beneficiary. Required when
+                    `transaction_types` includes `FREE_TRADE_ZONE`. Use the UAE
+                    TRN or TIN where the beneficiary has one; otherwise the
+                    identifier issued by the beneficiary's jurisdiction, such as
+                    a legal or business registration number.
                   example: '123456789098703'
                 principle_trn:
                   type: string
@@ -3932,9 +3938,11 @@ paths:
                 beneficiary_tax_number:
                   type: string
                   description: >-
-                    The TRN or TIN of the beneficiary for Free Trade Zone
-                    supplies. Required when `transaction_types` includes
-                    `FREE_TRADE_ZONE`.
+                    Identifier of the beneficiary. Required when
+                    `transaction_types` includes `FREE_TRADE_ZONE`. Use the UAE
+                    TRN or TIN where the beneficiary has one; otherwise the
+                    identifier issued by the beneficiary's jurisdiction, such as
+                    a legal or business registration number.
                   example: '123456789098703'
                 principle_trn:
                   type: string
@@ -8941,7 +8949,9 @@ components:
           example: invoice_01KMFSMEYVCDV0150T6P4WECVR
         beneficiary_tax_number:
           type: string
-          description: The TRN or TIN of the beneficiary in case of Free Trade Zone supply
+          description: >-
+            Identifier of the beneficiary, either its UAE TRN or TIN or the
+            identifier issued by its jurisdiction
           example: '100111222300003'
         principle_trn:
           type: string
@@ -9439,7 +9449,9 @@ components:
           example: 475
         beneficiary_tax_number:
           type: string
-          description: The TRN or TIN of the beneficiary in case of Free Trade Zone supply
+          description: >-
+            Identifier of the beneficiary, either its UAE TRN or TIN or the
+            identifier issued by its jurisdiction
           example: '100111222300003'
         principle_trn:
           type: string
@@ -10470,8 +10482,11 @@ components:
         beneficiary_tax_number:
           type: string
           description: >-
-            The TRN or TIN of the beneficiary for Free Trade Zone supplies.
-            Required when `transaction_types` includes `FREE_TRADE_ZONE`.
+            Identifier of the beneficiary. Required when `transaction_types`
+            includes `FREE_TRADE_ZONE`. Use the UAE TRN or TIN where the
+            beneficiary has one; otherwise the identifier issued by the
+            beneficiary's jurisdiction, such as a legal or business registration
+            number.
           example: '123456789098703'
         principle_trn:
           type: string
@@ -10660,8 +10675,11 @@ components:
         beneficiary_tax_number:
           type: string
           description: >-
-            The TRN or TIN of the beneficiary for Free Trade Zone supplies.
-            Required when `transaction_types` includes `FREE_TRADE_ZONE`.
+            Identifier of the beneficiary. Required when `transaction_types`
+            includes `FREE_TRADE_ZONE`. Use the UAE TRN or TIN where the
+            beneficiary has one; otherwise the identifier issued by the
+            beneficiary's jurisdiction, such as a legal or business registration
+            number.
           example: '123456789098703'
         principle_trn:
           type: string
