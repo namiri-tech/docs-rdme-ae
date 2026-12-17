@@ -1770,6 +1770,7 @@ paths:
                       price_discount: 0.25
                       quantity: 5000
                       tax_category_code: Z
+                      tax_exemption_reason: Export of goods outside the UAE
                       tax_rate: 0
                       unit_of_measure_code: H87
                   note: Tax invoice
@@ -8353,15 +8354,16 @@ components:
         tax_exemption_reason_code:
           type: string
           description: >-
-            The coded reason for VAT exemption if the allowance/charge is tax
-            exempt. See `GET /resources/tax-exemption-reasons` for available
-            values.
+            The coded reason for VAT exemption. Required when the
+            allowance/charge is category E. See `GET
+            /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
           type: string
           description: >-
-            The textual reason for VAT exemption if the allowance/charge is tax
-            exempt
+            Optional text explaining why the allowance/charge is exempt or why
+            no VAT is charged. It does not need a code, except that category E
+            needs `tax_exemption_reason_code`; not accepted for category S.
           example: Certain financial services
     InvoiceItemAllowanceCharge:
       type: object
@@ -8596,11 +8598,17 @@ components:
           example: 0.05
         tax_exemption_reason_code:
           type: string
-          description: The coded reason for VAT exemption on this line
+          description: >-
+            The coded reason for VAT exemption on this line. Required for
+            category E; must not be set for categories S, Z, O or N. See `GET
+            /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
           type: string
-          description: The textual reason for VAT exemption on this line
+          description: >-
+            Optional text explaining why the line is exempt or why no VAT is
+            charged. It does not need a code, except that category E needs
+            `tax_exemption_reason_code`; not accepted for category S.
           example: Certain financial services
         accounting_cost:
           type: string
@@ -9155,11 +9163,17 @@ components:
           example: 0.05
         tax_exemption_reason_code:
           type: string
-          description: The coded reason for VAT exemption on this line
+          description: >-
+            The coded reason for VAT exemption on this line. Required for
+            category E; must not be set for categories S, Z, O or N. See `GET
+            /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
           type: string
-          description: The textual reason for VAT exemption on this line
+          description: >-
+            Optional text explaining why the line is exempt or why no VAT is
+            charged. It does not need a code, except that category E needs
+            `tax_exemption_reason_code`; not accepted for category S.
           example: Certain financial services
         tax_scheme_id:
           type: string
@@ -10072,12 +10086,16 @@ components:
         tax_exemption_reason_code:
           type: string
           description: >-
-            The coded reason for VAT exemption. See `GET
+            The coded reason for VAT exemption. Required for category E; must
+            not be set for categories S, Z, O or N. See `GET
             /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
           type: string
-          description: The textual reason for VAT exemption
+          description: >-
+            Optional text explaining why the line is exempt or why no VAT is
+            charged. It does not need a code, except that category E needs
+            `tax_exemption_reason_code`; not accepted for category S.
           example: Certain financial services
         note:
           type: string
@@ -10263,12 +10281,16 @@ components:
         tax_exemption_reason_code:
           type: string
           description: >-
-            The coded reason for VAT exemption. See `GET
+            The coded reason for VAT exemption. Required for category E; must
+            not be set for categories S, Z, O or N. See `GET
             /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
           type: string
-          description: The textual reason for VAT exemption
+          description: >-
+            Optional text explaining why the line is exempt or why no VAT is
+            charged. It does not need a code, except that category E needs
+            `tax_exemption_reason_code`; not accepted for category S.
           example: Certain financial services
         order_line_reference:
           $ref: '#/components/schemas/OrderReference'
