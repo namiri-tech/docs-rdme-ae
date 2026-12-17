@@ -1038,7 +1038,10 @@ paths:
                   example: 3.67
                 customer_party_id:
                   type: string
-                  description: The DigiTax party ID of the buyer
+                  description: >-
+                    The DigiTax party ID of the buyer. The buyer needs a tax
+                    registration number (TRN) when any line uses reverse charge
+                    (AE)
                   example: party_01HC3J1VVVM05YCTS61G7V3KC6
                 payee_party:
                   $ref: '#/components/schemas/PayeeParty'
@@ -2631,7 +2634,10 @@ paths:
                   example: 1
                 customer_party_id:
                   type: string
-                  description: The DigiTax party ID of the buyer
+                  description: >-
+                    The DigiTax party ID of the buyer. The buyer needs a tax
+                    registration number (TRN) when any line uses reverse charge
+                    (AE)
                   example: party_01HC3J1VVVM05YCTS61G7V3KC6
                 payee_party:
                   $ref: '#/components/schemas/PayeeParty'
