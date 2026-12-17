@@ -8361,8 +8361,9 @@ components:
           type: string
           description: >-
             The coded reason for VAT exemption. Required when the
-            allowance/charge is category E. See `GET
-            /resources/tax-exemption-reasons` for available values.
+            allowance/charge is category E; must not be set for any other
+            category. See `GET /resources/tax-exemption-reasons` for available
+            values.
           example: DL8.46.1
         tax_exemption_reason:
           type: string
@@ -8606,7 +8607,7 @@ components:
           type: string
           description: >-
             The coded reason for VAT exemption on this line. Required for
-            category E; must not be set for categories S, Z, O or N. See `GET
+            category E; must not be set for any other category. See `GET
             /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
@@ -9170,8 +9171,7 @@ components:
         tax_exemption_reason_code:
           type: string
           description: >-
-            The coded reason for VAT exemption on this line. Required for
-            category E; must not be set for categories S, Z, O or N. See `GET
+            The coded reason for VAT exemption on this line. See `GET
             /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
@@ -10093,7 +10093,7 @@ components:
           type: string
           description: >-
             The coded reason for VAT exemption. Required for category E; must
-            not be set for categories S, Z, O or N. See `GET
+            not be set for any other category. See `GET
             /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
@@ -10288,7 +10288,7 @@ components:
           type: string
           description: >-
             The coded reason for VAT exemption. Required for category E; must
-            not be set for categories S, Z, O or N. See `GET
+            not be set for any other category. See `GET
             /resources/tax-exemption-reasons` for available values.
           example: DL8.46.1
         tax_exemption_reason:
