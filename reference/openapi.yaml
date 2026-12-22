@@ -1132,7 +1132,6 @@ paths:
                   example: 0
                 beneficiary_tax_number:
                   type: string
-                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -2723,7 +2722,6 @@ paths:
                     - CONTINUOUS_SUPPLY
                 beneficiary_tax_number:
                   type: string
-                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -3442,7 +3440,6 @@ paths:
                   example: 0
                 beneficiary_tax_number:
                   type: string
-                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -3938,7 +3935,6 @@ paths:
                     - CONTINUOUS_SUPPLY
                 beneficiary_tax_number:
                   type: string
-                  maxLength: 15
                   description: >-
                     The TRN or TIN of the beneficiary for Free Trade Zone
                     supplies. Required when `transaction_types` includes
@@ -10483,7 +10479,6 @@ components:
           example: 0
         beneficiary_tax_number:
           type: string
-          maxLength: 15
           description: >-
             The TRN or TIN of the beneficiary for Free Trade Zone supplies.
             Required when `transaction_types` includes `FREE_TRADE_ZONE`.
@@ -10675,7 +10670,6 @@ components:
             - CONTINUOUS_SUPPLY
         beneficiary_tax_number:
           type: string
-          maxLength: 15
           description: >-
             The TRN or TIN of the beneficiary for Free Trade Zone supplies.
             Required when `transaction_types` includes `FREE_TRADE_ZONE`.
