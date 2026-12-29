@@ -4185,9 +4185,12 @@ paths:
       description: >
         Creates a PINT-AE compliant e-invoice in one request, without creating
         the buyer or the items first, and submits it to the Peppol network. The
-        buyer is matched on `tax_identification_number` and each line's item on
-        `item_code`, both within the authenticated branch — whatever already
-        exists is reused unchanged, whatever is missing is created. Every rule
+        buyer is matched on `tax_identification_number` and `address.country_code`,
+        and each line's item on `item_code`, both within your business. An
+        existing buyer is reused with its saved details, except that
+        `uae_registered` is updated when you send it. An existing item is updated
+        with the details you send, which does not change earlier invoices.
+        Whatever is missing is created. Every rule
         that `POST /invoices` applies also applies here. Note that the parties
         and items are created before the invoice is validated, so a rejected
         invoice can leave them behind.
@@ -6280,10 +6283,13 @@ paths:
       summary: Create a UAE Credit Note with the buyer and items inline
       description: >
         Creates a credit note in one request, without creating the buyer or the
-        items first. The buyer is matched on `tax_identification_number` and
-        each line's item on `item_code`, both within the authenticated branch —
-        whatever already exists is reused unchanged, whatever is missing is
-        created. Every rule that `POST /credit-notes` applies also applies here.
+        items first. The
+        buyer is matched on `tax_identification_number` and `address.country_code`,
+        and each line's item on `item_code`, both within your business. An
+        existing buyer is reused with its saved details, except that
+        `uae_registered` is updated when you send it. An existing item is updated
+        with the details you send, which does not change earlier invoices.
+        Whatever is missing is created. Every rule that `POST /credit-notes` applies also applies here.
         `original_invoice_id` is required unless `credit_note_reason_code` is
         `VD`, which ibr-055-ae exempts.
       security:
@@ -6671,10 +6677,12 @@ paths:
       summary: Create a UAE Self-Billed Invoice with the supplier and items inline
       description: >
         Creates a self-billed invoice in one request, without creating the
-        supplier or the items first. The supplier is matched on
-        `tax_identification_number` and each line's item on `item_code`, both
-        within the authenticated branch — whatever already exists is reused
-        unchanged, whatever is missing is created. Every rule that `POST
+        supplier or the items first. The
+        supplier is matched on `tax_identification_number` and each line's item on
+        `item_code`, both within your business. An existing supplier is reused
+        with its saved details. An existing item is updated with the details you
+        send, which does not change earlier invoices. Whatever is missing is
+        created. Every rule that `POST
         /self-billed-invoices` applies also applies here.
       security:
         - apiKeyAuth: []
@@ -6847,10 +6855,12 @@ paths:
       summary: Create a UAE Self-Billed Credit Note with the supplier and items inline
       description: >
         Creates a self-billed credit note in one request, without creating the
-        supplier or the items first. The supplier is matched on
-        `tax_identification_number` and each line's item on `item_code`, both
-        within the authenticated branch — whatever already exists is reused
-        unchanged, whatever is missing is created. Every rule that `POST
+        supplier or the items first. The
+        supplier is matched on `tax_identification_number` and each line's item on
+        `item_code`, both within your business. An existing supplier is reused
+        with its saved details. An existing item is updated with the details you
+        send, which does not change earlier invoices. Whatever is missing is
+        created. Every rule that `POST
         /self-billed-credit-notes` applies also applies here.
         `original_invoice_id` is required unless `credit_note_reason_code` is
         `VD`, which ibr-055-ae exempts.
@@ -10164,9 +10174,10 @@ components:
       type: object
       description: >-
         An invoice line together with the catalogue item it bills. `item_code`
-        is matched within the branch — an existing item is reused unchanged,
-        otherwise one is created from the catalogue fields. Two lines in the
-        same request may not share an `item_code`.
+        is matched within your business: an existing item is updated with the
+        details you send, which does not change earlier invoices, and otherwise
+        one is created. Lines in the same request can share an `item_code` only
+        if their item details are the same; the tax category can differ.
       required:
         - item_code
         - name
