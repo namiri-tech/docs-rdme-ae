@@ -11,7 +11,7 @@ metadata:
 - `issue_date`: not future, not >30 days past, evaluated in Asia/Dubai time.
 - `due_date`: required when the payable amount > 0, unless `DEEMED_SUPPLY`.&#x20;
 - `tax_point_date`: must be before `issue_date`.
-- `trader_invoice_number`: unique per branch (checked in-app + DB unique constraint, race-safe).
+- `trader_invoice_number`: unique within your business, across invoices, credit notes, self-billed invoices and self-billed credit notes.
 - `note`: required when `invoice_period.billing_frequency_code = OTH`.
 - `beneficiary_trn` / `principle_trn`: valid TRN; required by `FREE_TRADE_ZONE`/`AGENT_BILLING` respectively; principle TRN must differ from the branch's own TRN.
 - `customer_party_id` / `payee_party_id` / `tax_representative_party_id` / `supplier_id`: must reference existing entities in the branch.
