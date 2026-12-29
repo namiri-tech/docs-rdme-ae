@@ -46,7 +46,7 @@ For the interactive DigiTax UAE API, these are the primary HTTP response codes:
 * **401 Unauthorized**: Authentication failed (missing or invalid `X-API-Key`).
 * **403 Forbidden**: Authenticated business lacks permissions for this operation.
 * **404 Not Found**: Resource or endpoint path not found.
-* **409 Conflict**: Duplicate unique constraint (e.g., a `trader_invoice_number` your business has already used, or a party with the same country and TIN).
+* **409 Conflict**: Duplicate unique constraint (e.g., a `trader_invoice_number` or `item_code` your business has already used, or a party with the same country and TIN).
 * **412 Precondition Failed**: Business logic precondition not met.
 * **429 Too Many Requests**: Rate limit exceeded.
 * **500 Internal Server Error**: Internal server issue.
@@ -71,7 +71,7 @@ For the interactive DigiTax UAE API, these are the primary HTTP response codes:
 | **401 Unauthorized** | Missing, expired, or invalid API Key | Returned when `X-API-Key` header is missing or inactive (`{"message": "bad credentials"}`).<br/>**Action**: Verify your API Key from the DigiTax dashboard. |
 | **403 Forbidden** | Insufficient permissions | The API Key does not have rights to access this branch or resource. |
 | **404 Not Found** | Resource or route not found | **Action**: Check the URL path and ID parameter. |
-| **409 Conflict** | Unique constraint violation | **Example**: `trader_invoice_number` must be unique within your business, across invoices, credit notes, self-billed invoices and self-billed credit notes.<br/>**Action**: Check whether the existing document is the one you meant to create before you use a new number. See **Duplicate numbers and safe retries** below. |
+| **409 Conflict** | Unique constraint violation | **Example**: `trader_invoice_number` must be unique within your business, across invoices, credit notes, self-billed invoices and self-billed credit notes. Items and parties have unique fields too.<br/>**Action**: Check whether the existing record is the one you meant to create before you send a new value. See **Duplicate numbers and safe retries** below. |
 | **412 Precondition Failed** | Business state precondition failed | **Example**: In credit notes, `items sent are more than those in the original invoice`.<br/>**Action**: Verify that references to the original document match before issuing the credit note. |
 | **429 Too Many Requests** | Rate limit quota reached | **Action**: Back off and retry requests with exponential backoff. |
 | **5XX Server Errors** | Service interruption or upstream error | **Action**: Check DigiTax status advisories or reach out to [support@namiri.tech](mailto:support@namiri.tech). |
@@ -80,9 +80,17 @@ For the interactive DigiTax UAE API, these are the primary HTTP response codes:
 
 ## Duplicate numbers and safe retries
 
-There is no `Idempotency-Key` header. `trader_invoice_number` does that job: repeating a request with the same number does not create a second document. Always send a non-empty number.
+There is no `Idempotency-Key` header. Instead, each record has fields that must be unique within your business. Repeating a request with the same values returns **409 Conflict** and does not create a second record.
 
-A duplicate number returns **409 Conflict**:
+| Record | Unique fields in the request | `message` in the 409 response | `metadata` in the 409 response |
+| :--- | :--- | :--- | :--- |
+| Invoices, credit notes and their self-billed versions | `trader_invoice_number` | `trader_invoice_number has already been used` | `trader_invoice_number`, `existing_invoice_id` |
+| Items | `item_code` | `item_code has already been used` | Not returned |
+| Parties | `address.country_code` and `tax_identification_number` (TIN) together | `party already exists` | Not returned |
+
+### Invoices and credit notes
+
+`trader_invoice_number` must be unique across invoices, credit notes, self-billed invoices and self-billed credit notes. Always send a non-empty number.
 
 ```json
 {
@@ -99,9 +107,45 @@ If two requests with the same number arrive at almost the same moment, `metadata
 
 A document whose `overall_status` is `FAILED` keeps its number. Issue the corrected document with a new `trader_invoice_number`.
 
+### Items
+
+`POST /items` returns this when another item already has the same `item_code`:
+
+```json
+{
+  "message": "item_code has already been used",
+  "code": "409"
+}
+```
+
+`PUT /items/{item_id}` returns the same response if you add an `item_code` that another item already has.
+
+`item_code` is optional. Without one, repeating the request creates a second item, so send an `item_code` if you may need to retry.
+
+The response does not include the existing item's ID. To find it, page through `GET /items` and match on `item_code`.
+
+### Parties
+
+`POST /parties` returns this when a party with the same `address.country_code` and `tax_identification_number` already exists:
+
+```json
+{
+  "message": "party already exists",
+  "code": "409"
+}
+```
+
+The same TIN in a different country is a different party. `tax_registration_number` (TRN) is not part of the check.
+
+The response does not include the existing party's ID. To find it, page through `GET /parties` and match on both fields.
+
+The detailed endpoints, such as `POST /detailed-invoices`, do not return a 409 for an item or party that already exists. An existing item is updated with the details you send. An existing party is reused, and its saved name, address and contact details do not change.
+
 ### After a timeout or a 5XX error
 
-The document may have been created. Send the same request again with the **same** `trader_invoice_number`:
+For parties, and for items that have an `item_code`, send the same request again. A **409 Conflict** means the record already exists. For an item without an `item_code`, check `GET /items` before you retry.
+
+For invoices and credit notes, the document may have been created. Send the same request again with the **same** `trader_invoice_number`:
 
 | Response | Meaning | Action |
 | :--- | :--- | :--- |
